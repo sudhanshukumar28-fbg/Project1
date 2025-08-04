@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build ToDo App",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "main.cpp",
+        "Task.cpp",
+        "TaskManager.cpp",
+        "-o",
+        "todoApp"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
